@@ -11,7 +11,7 @@ A calm, conversational theme that is easy on the eyes.
 - Nunito typeface, round corners, roomy spacing and a chat-box composer.
 - A soft pastel terminal palette.
 
-File: [`themes/chatter.collie-theme.json`](themes/chatter.collie-theme.json)
+File: [`collie-theme.json`](collie-theme.json)
 
 ## Install
 
